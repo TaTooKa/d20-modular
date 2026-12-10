@@ -1,4 +1,4 @@
-﻿Reglas básicas
+Reglas básicas
 ==============
 
 Resolución de Acciones
@@ -73,10 +73,12 @@ Distancia
 
 Hay cuatro “categorías de Distancia”: Adyacente, Cercana, Mediana y Lejana.
 
-* ADYACENTE está lo suficientemente cerca para que puedas alcanzarlo o tocarlo.
-* CERCANA está a <= 2m; puedes cruzar esa distancia con una acción gratuita.
-* MEDIANA está a 3~10m; Tendrás que gastar una acción para moverte.
-* LEJANA está a 20+ m; Tendrás que gastar dos o más acciones de movimiento para alcanzarlo.
+* **ADYACENTE** está lo suficientemente cerca para que puedas alcanzarlo o tocarlo.
+* **CERCANA** está a <= 2m; puedes cruzar esa distancia con una acción gratuita.
+* **MEDIANA** está a 3~10m; Tendrás que gastar una acción para moverte.
+* **LEJANA** está a 20+ m; Tendrás que gastar dos o más acciones de movimiento para alcanzarlo.
+
+Alternativamente, puedes usar medidas de distancia más precisas, como pies o metros: 5 pies equivalen a 1.5m.
 
 Duración
 ~~~~~~~~
