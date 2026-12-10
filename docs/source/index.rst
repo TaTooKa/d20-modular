@@ -8,7 +8,6 @@ d20 Modular
    :hidden:
 
    pages/rules/reglas-basicas
-   pages/rules/reglas-opcionales
    pages/rules/preceptos
    pages/rules/referencias
 
