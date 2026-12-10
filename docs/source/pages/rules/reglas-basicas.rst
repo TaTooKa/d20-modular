@@ -28,9 +28,9 @@ VIGOR, DESTREZA, PERCEPCIÓN, INTELIGENCIA, VOLUNTAD, CARISMA
 Mod   Rango           Descripción
 ===== =============== ==============================
 -4    Deficiente      Humano mínimo
--3    Deficiente      Humano mínimo
+-3    Limitado        Humano bajo
 -2    Mediocre        Humano por debajo de la media
--1    Mediocre        Humano por debajo de la media
+-1    Insuficiente    Humano algo flojo
 +0    Promedio        Humano Promedio
 +1    Bueno           Humano por sobre la media
 +2    Sobresaliente   Humano destacable
@@ -51,14 +51,14 @@ Salud
 
 3 + VIGOR + Nivel Total
 
-Si la Salud llega a 0 menos, TODO
+Si la Salud llega a 0 menos, el personaje está fuera de combate (noqueado, inconsciente, etc.) y puede morir si no recibe atención médica.
 
 Compostura
 ~~~~~~~~~~
 
 3 + VOLUNTAD + Nivel Total
 
-Si la Compostura llega a 0 menos, TODO
+Si la Compostura llega a 0 menos, el personaje está deshabilitado (ido, en shock, completamente asustado, avergonzado, sin palabras, etc.).
 
 Descansar
 ~~~~~~~~~
