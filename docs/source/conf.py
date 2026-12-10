@@ -40,7 +40,7 @@ epub_show_urls = 'footnote'
 # relative to this directory. They are copied after the builtin static files,
 # so a file named "default.css" will overwrite the builtin "default.css".
 html_static_path = ['_static']
-# html_logo = "_static/images/d20-modular-logo.png"  # Agregar el logo cuando exista
+html_logo = "_static/images/d20-Modular-logo.png" 
 html_theme_options = {
     'logo_only': True,
     'display_version': True,
