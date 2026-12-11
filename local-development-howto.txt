@@ -1,0 +1,1 @@
+& C:\code\d20-modular\.venv\Scripts\python.exe -m sphinx_autobuild docs\source docs\build\html

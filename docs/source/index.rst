@@ -8,8 +8,7 @@ d20 Modular
    :hidden:
 
    pages/rules/reglas-basicas
-   pages/rules/preceptos
-   pages/rules/referencias
+   pages/rules/combates-violencia
 
 .. toctree::
    :caption: Mundos

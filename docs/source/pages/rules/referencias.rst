@@ -1,4 +1,0 @@
-﻿Referencias
-===========
-
-Contenido por escribir.
