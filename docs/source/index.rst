@@ -9,6 +9,8 @@ d20 Modular
 
    pages/rules/reglas-basicas
    pages/rules/combates-violencia
+   pages/rules/resistencia-recuperacion
+   pages/rules/super-poderes
 
 .. toctree::
    :caption: Mundos
