@@ -92,4 +92,10 @@ Duración
 * Siglos
 * Milenios
 
+Experiencia y Subida de Nivel
+-----------------------------
+
+Cuando un personaje termina una aventura o completa una empresa, gana 1 Punto de Experiencia (PX).
+
+Cada 5 PX, el personaje sube un nivel en una clase que elija (Ganando un nuevo beneficio de esa clase).
 
