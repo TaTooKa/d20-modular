@@ -15,12 +15,12 @@ Combate con Armas a Distancia
 -----------------------------
 
 Distancia
-~~~~~~~~~
+*********
 
 TODO
 
 Silueta
-~~~~~~~
+*******
 
 La "Silueta" es una simplificación de la sección visible y el tamaño del objetivo al cual disparar. Cuanto más grande su silueta, más fácil será acertarle.
 
@@ -40,7 +40,7 @@ Por cada incremento de tamaño (persona > automóvil > camión > casa, etc), la 
    "Casa / Cabaña", "-4"
 
 Cobertura
-~~~~~~~~~
+*********
 
 Si alguien está a cubierto, la dificultad para acertarle se incrementa:
 
@@ -52,12 +52,12 @@ Si alguien está a cubierto, la dificultad para acertarle se incrementa:
    "Total (cuerpo completo detrás de cobertura)", "Imposible"
 
 Armas
-~~~~~
+*****
 
 TODO
 
-Disparos en Ráfaga/Full-Auto
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Disparos en Ráfaga/Automático
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 La mayoría de armas de fuego disparan de a un proyectil a la vez ("Single-Shot", o "SS"). Hay armas automáticas que pueden ser disparadas en Ráfaga ("Burst-Fire", o "BF") o en modo Automático ("Full-Auto", o "FA"). Cuando un personaje dispare en su turno, su jugador simplemente debe declarar en qué modo de fuego lo hará, gastando el mínimo de balas requeridas y ganando los beneficios correspondientes.
 
@@ -69,18 +69,18 @@ La mayoría de armas de fuego disparan de a un proyectil a la vez ("Single-Shot"
    "Automático (FA)", "6", "+2 a la tirada de ataque + tira el daño dos veces."
 
 Apuntar
-^^^^^^^
+~~~~~~~
 
 * Si un personaje gasta su movimiento durante ese turno para apuntar, gana +1 a la tirada de disparo.
 * Si un personaje pasa todo su turno apuntando, gana +2 a la tirada de disparo en el próximo Round (acumulativo con el anterior).
 
 Fuego de cobertura
-^^^^^^^^^^^^^^^^^^
+~~~~~~~~~~~~~~~~~~
 
 TODO
 
 Explosivos
-^^^^^^^^^^
+~~~~~~~~~~
 
 TODO
 
@@ -88,17 +88,17 @@ Combate Meleé / Cuerpo a Cuerpo
 -------------------------------
 
 Alcance
-~~~~~~~
+*******
 
 TODO
 
 A Dos manos, o Dos Armas
-~~~~~~~~~~~~~~~~~~~~~~~~
+************************
 
 TODO
 
 Presas y Agarres
-~~~~~~~~~~~~~~~~
+****************
 
 TODO
 
@@ -108,16 +108,16 @@ Combate con Miniaturas
 TODO
 
 Unidades de medida, Escalas y Grillas
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+*************************************
 
 TODO
 
 Movimiento
-^^^^^^^^^^
+~~~~~~~~~~
 
 TODO
 
 Mecánicas Especiales
-~~~~~~~~~~~~~~~~~~~~
+********************
 
 (Flanqueo, Barrida, Empuje)
