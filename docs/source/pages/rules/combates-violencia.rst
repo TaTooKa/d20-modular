@@ -42,7 +42,14 @@ Por cada incremento de tamaño (persona > automóvil > camión > casa, etc), la 
 Cobertura
 ~~~~~~~~~
 
-TODO
+Si alguien está a cubierto, la dificultad para acertarle se incrementa:
+
+.. csv-table::
+   :header: "Cobertura", "Modificador a la Dificultad"
+
+   "Parcial (mitad del cuerpo visible)", "+2"
+   "Completa (solo la cabeza u hombros visibles)", "+4"
+   "Total (cuerpo completo detrás de cobertura)", "Imposible"
 
 Armas
 ~~~~~
@@ -52,12 +59,20 @@ TODO
 Disparos en Ráfaga/Full-Auto
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-TODO
+La mayoría de armas de fuego disparan de a un proyectil a la vez ("Single-Shot", o "SS"). Hay armas automáticas que pueden ser disparadas en Ráfaga ("Burst-Fire", o "BF") o en modo Automático ("Full-Auto", o "FA"). Cuando un personaje dispare en su turno, su jugador simplemente debe declarar en qué modo de fuego lo hará, gastando el mínimo de balas requeridas y ganando los beneficios correspondientes.
+
+.. csv-table::
+   :header: "Modo de Disparo", "Mínimo de balas a gastar", "Efecto"
+
+   "Normal (SS)", "1", "ataque y daño normales."
+   "Ráfaga (BF)", "3", "+1 a la tirada de ataque + tira el daño con Ventaja."
+   "Automático (FA)", "6", "+2 a la tirada de ataque + tira el daño dos veces."
 
 Apuntar
 ^^^^^^^
 
-TODO
+* Si un personaje gasta su movimiento durante ese turno para apuntar, gana +1 a la tirada de disparo.
+* Si un personaje pasa todo su turno apuntando, gana +2 a la tirada de disparo en el próximo Round (acumulativo con el anterior).
 
 Fuego de cobertura
 ^^^^^^^^^^^^^^^^^^
