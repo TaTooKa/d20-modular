@@ -156,7 +156,7 @@ Solo cuando todas las infecciones de un personaje han sido curadas, este comienz
 Tratando Desangrado
 ~~~~~~~~~~~~~~~~~~~
 
-Un desangrado se puede "ralentizar" parcialmente, tapando la herida o apretándola: gasta una acción haciéndolo (o sufre penalizadores por estar usando una mano para cubrir/apretar la herida), y reduces el desangrado en un nivel (masivo->grave->leve->nada) mientras lo estés haciendo. 
+Un desangrado se puede "ralentizar" parcialmente, tapando la herida o apretándola: gasta una acción o sufre penalizadores por estar usando una mano para cubrir/apretar la herida, y reduces el desangrado en un nivel (masivo->grave->leve->nada) mientras lo estés haciendo. 
 
 Para curar el desangrado de forma permanente, deberás:
 

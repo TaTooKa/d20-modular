@@ -17,6 +17,10 @@ Como agregado a las reglas de Iniciativa, esta mecánica permite a los personaje
 
 Con el resultado de la tirada de Iniciativa, por cada 5 puntos por encima del resultado de iniciativa del siguiente participante, ese personaje tiene una acción extra.
 
+Armadura / Protección
+---------------------
+
+TODO
 
 Combate con Armas a Distancia
 -----------------------------
