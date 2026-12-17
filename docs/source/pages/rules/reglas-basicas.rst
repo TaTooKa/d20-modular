@@ -23,15 +23,30 @@ Críticos
 
 20 Natural -> Explota el dado (tira otro d20 y suma al resultado al anterior)
 
-Cada 10 por encima de la dificultad, duplica el daño (+10 = 2X, +20 = 4X, etc)
+Cada 10 por encima de la dificultad -> duplica el daño o el efecto causado (+10 = 2X, +20 = 4X, etc)
 
 Algunas habilidades podrían agrandar la chance de crítico natural (+1 = 19-20, +2 = 18-20, etc)
 
+Ventaja y Desventaja
+********************
+
+Cuando obtienes "Ventaja", tira dos dados y quédate con el resultado más alto. Con "Desventaja" tiras dos dados y te quedas con el resultado más bajo.
+
+Típicamente, las Ventajas y Desventajas se cancelan entre sí, y solo puedes terminar con una Ventaja o una Desventaja (es decir siempre tiras como máximo dos dados de ese tipo).
 
 Atributos
 ---------
 
-VIGOR, DESTREZA, PERCEPCIÓN, INTELIGENCIA, VOLUNTAD, CARISMA
+Los Atributos de los personajes son: VIGOR, DESTREZA, PERCEPCIÓN, INTELIGENCIA, VOLUNTAD, CARISMA
+
+* **VIGOR**: Fuerza bruta, resistencia física, aguante
+* **DESTREZA**: Agilidad, motricidad fina, velocidad de reacción
+* **PERCEPCIÓN**: Capacidad de detectar detalles o peligros, o apuntar con precisión
+* **INTELIGENCIA**: Intelecto, memoria, lógica, astucia
+* **VOLUNTAD**: aguante psicológico, valentía, coraje, resistencia mental
+* **CARISMA**: personalidad, atracción, comunicación, conciencia social
+
+Un humano típico ronda el +0 (o está cerca de la media) en la mayoría de los Atributos:
 
 ===== =============== ==============================
 Mod   Rango           Descripción
@@ -58,14 +73,14 @@ Salud y Compostura
 Salud
 ~~~~~
 
-3 + VIGOR + Nivel Total
+  3 + VIGOR + Nivel Total
 
 Si la Salud llega a 0 menos, el personaje está fuera de combate (noqueado, inconsciente, etc.) y puede morir si no recibe atención médica.
 
 Compostura
 ~~~~~~~~~~
 
-3 + VOLUNTAD + Nivel Total
+  3 + VOLUNTAD + Nivel Total
 
 Si la Compostura llega a 0 menos, el personaje está deshabilitado (ido, en shock, completamente asustado, avergonzado, sin palabras, etc.).
 

@@ -6,7 +6,7 @@ Salud
 
 La Salud representa la capacidad de un personaje para resistir daño físico y mantenerse activo en acción. Se calcula como:
 
-3 + VIGOR + Nivel Total
+   3 + VIGOR + Nivel Total
 
 Si la Salud llega a 0 menos, el personaje está fuera de combate (noqueado, inconsciente, etc.) y puede morir si no recibe atención médica.
 
@@ -15,7 +15,7 @@ Compostura
 
 La Compostura representa la capacidad de un personaje para resistir daño mental o emocional, y mantenerse activo en acción. Se calcula como:
 
-3 + VOLUNTAD + Nivel Total
+   3 + VOLUNTAD + Nivel Total
 
 Si la Compostura llega a 0 menos, el personaje está deshabilitado (ido, en shock, completamente asustado, avergonzado, sin palabras, etc.).
 
@@ -92,7 +92,7 @@ Cabeza
 Infecciones
 ***********
 
-Algunas heridas pueden infectarse si no se tratan adecuadamente. Si una herida pasa un día sin **Tratamiento Adecuado**, el personaje debe tirar VIG con Dificultad 10 + [cantidad de heridas e infecciones que ya tiene]. Si falla, el personaje sufre una Infección. 
+Algunas heridas pueden infectarse si no se tratan adecuadamente. Si una herida pasa un día sin :ref:`Tratamiento Adecuado <tratando-heridas>`, el personaje debe tirar VIG con Dificultad 10 + [cantidad de heridas e infecciones que ya tiene]. Si falla, el personaje sufre una Infección. 
 
 Sufriendo Infecciones
 ~~~~~~~~~~~~~~~~~~~~~
@@ -103,6 +103,8 @@ Una Infección causa -1 a la Salud máxima por día que pase sin **Tratamiento A
 * Si tu Salud máxima llega a 1/4 de su valor convencional, sufres **gangrena** en la parte del cuerpo afectada, que te penaliza con -1 VIG.
 * Si tu Salud máxima llega a 1, sufres **sepsis**, que te penaliza con -1 a TODAS las tiradas.
 * Si tu Salud máxima llega a 0, has **muerto** por la infección.
+
+Las infecciones también pueden curarse con el :ref:`tratamiento adecuado <tratando-infecciones>`.
 
 .. _desangrado:
 
@@ -119,22 +121,68 @@ Si se está fuera de Iniciativa, considera cada Round como ~1 minuto.
 
 Si el personaje se está desangrando por múltiples heridas, la pérdida de Salud es acumulativa.
 
+El desangramiento puede frenarse con :ref:`Tratamiento Adecuado <tratando-desangrado>`.
+
 Descanso y Recuperación
 -----------------------
 
-**Descanso**: Cada personaje recupera 1 Punto de Salud y Compostura por hora (a menos que esté hambriento/sediento).
+**Descanso**: Cada personaje recupera 1 Punto de Salud y Compostura por hora (a menos que esté :ref:`hambriento/sediento <hambre-sed>`).
 
-**Buen Descanso**: (en un lugar cómodo y seguro) -> recupera 2 Puntos de Salud y Compostura por hora (a menos que esté hambriento/sediento). 
+**Buen Descanso**: (en un lugar cómodo y seguro) -> recupera 2 Puntos de Salud y Compostura por hora (a menos que esté :ref:`hambriento/sediento <hambre-sed>`). 
 
-Tratamiento Adecuado de Heridas
-*******************************
-
-TODO
+.. _hambre-sed:
 
 Hambre y Sed
 ************
 
 al final de cada día, cada personaje pierde puntos de Salud y Compostura iguales a la cantidad de días que han pasado sin comer/beber. 
+
+Tratamiento Adecuado de Heridas
+*******************************
+
+.. _tratando-infecciones:
+
+Tratando Infecciones
+~~~~~~~~~~~~~~~~~~~~
+
+El personaje tratando la infección debe realizar una tirada de **INT contra una Dificultad de 12 + [Puntos de Salud Máxima perdidos del paciente con la infección]**, además de gastar una unidad de *desinfectantes* y *antibióticos* (si no tiene alguno de estos insumos, la dificultad sube +2 por cada faltante).
+
+Con un éxito, se remueve esa infección. Si se falla pero se usaron antibióticos, ese día no se pierde puntos de Salud Máxima por infección.
+
+Solo cuando todas las infecciones de un personaje han sido curadas, este comienza a recuperar 1 Punto de Salud Máxima por día, hasta llegar a su típico máximo.
+
+.. _tratando-desangrado:
+
+Tratando Desangrado
+~~~~~~~~~~~~~~~~~~~
+
+Un desangrado se puede "ralentizar" parcialmente, tapando la herida o apretándola: gasta una acción haciéndolo (o sufre penalizadores por estar usando una mano para cubrir/apretar la herida), y reduces el desangrado en un nivel (masivo->grave->leve->nada) mientras lo estés haciendo. 
+
+Para curar el desangrado de forma permanente, deberás:
+
+* **Desangrado leve**: Usar vendas o un torniquete y pasar una tirada de INT con Dificultad 12.
+* **Desangrado grave**: Usar aguja e hilo para realizar una sutura, y pasar una tirada de INT con Dificultad 14. 
+* **Desangrado masivo**: Usar aguja e hilo para sutura, o incluso puede requerir cirugía si es sangrado interno o una arteria importante (a discresión del DJ), y pasar una tirada de INT con Dificultad 16. 
+
+Utilizar los insumos y pasar el chequeo cura el desangrado definitivamente. Fallar el chequeo solo lo frena temporalmente; cualquier movimiento brusco o esfuerzo físico (cualquier acción que requiera un chequeo de VIG o DES) haría que la venda o sutura se salga y vuelva inmediatamente el desangrado con sus efectos. 
+
+.. _tratando-heridas:
+
+Tratando Otro Tipo de Heridas
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Para tratar cualquier otro tipo de heridas (por ejemplo, las de las tablas de Heridas de más arriba), el personaje debe gastar insumos médicos y someterse a un tratamiento (vendas, cirugía, descanso, recuperación en cama, toma periódica de medicamentos, etc). 
+
+Típicamente no hace falta una tirada, pero sí se requerirá pasar cierto tiempo de descanso/recuperación dependiendo de la gravedad de la herida. Usa la siguiente tabla como guía, dependiendo del "nivel" de la herida (basado en el daño recibido):
+
+.. csv-table::
+   :header: "Nivel de la Herida (por daño)", "Tiempo de recuperación luego de recibir Tratamiento Adecuado"
+
+   "1~2", "12 horas"
+   "3~4", "48 horas"
+   "5~6", "1 semana"
+   "7~8", "1 mes"
+   "9+", "3 meses"
 
 Muerte Incierta
 ---------------
