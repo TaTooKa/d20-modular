@@ -10,6 +10,13 @@ En cada round se actúa en órden de iniciativa de mayor a menor.
 
 En su turno, un Personaje se puede mover hasta una distancia CERCANA y hacer una acción.
 
+Velocidad
+*********
+
+Como agregado a las reglas de Iniciativa, esta mecánica permite a los personajes más veloces actuar más veces.
+
+Con el resultado de la tirada de Iniciativa, por cada 5 puntos por encima del resultado de iniciativa del siguiente participante, ese personaje tiene una acción extra.
+
 
 Combate con Armas a Distancia
 -----------------------------

@@ -4,10 +4,10 @@ Reglas básicas
 Resolución de Acciones
 ----------------------
 
-d20 ±  ATRIBUTO (± Modificadores) vs DIFICULTAD
+   d20 ±  ATRIBUTO (± Modificadores) vs DIFICULTAD
 
 Dificultad
-~~~~~~~~~~
+**********
 
 * Fácil: 5
 * Normal: 10
@@ -17,6 +17,15 @@ Dificultad
 * Imposible: 30
 
 Dificultad establecida por PJ / PNJ: 10 + ATRIBUTO (± Modificadores)
+
+Críticos
+********
+
+20 Natural -> Explota el dado (tira otro d20 y suma al resultado al anterior)
+
+Cada 10 por encima de la dificultad, duplica el daño (+10 = 2X, +20 = 4X, etc)
+
+Algunas habilidades podrían agrandar la chance de crítico natural (+1 = 19-20, +2 = 18-20, etc)
 
 
 Atributos

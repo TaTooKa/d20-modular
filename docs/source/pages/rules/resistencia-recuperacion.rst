@@ -92,17 +92,17 @@ Cabeza
 Infecciones
 ***********
 
-Algunas heridas pueden infectarse si no se tratan adecuadamente. Si una herida pasa un día sin Tratamiento Adecuado, el personaje debe tirar VIG con Dificultad 10 + [cantidad de heridas e infecciones que ya tiene]. Si falla, el personaje sufre una Infección. 
+Algunas heridas pueden infectarse si no se tratan adecuadamente. Si una herida pasa un día sin **Tratamiento Adecuado**, el personaje debe tirar VIG con Dificultad 10 + [cantidad de heridas e infecciones que ya tiene]. Si falla, el personaje sufre una Infección. 
 
 Sufriendo Infecciones
 ~~~~~~~~~~~~~~~~~~~~~
 
-Una Infección causa -1 a la Salud máxima por día que pase sin Tratamiento Adecuado. Si sufre multiples Infecciones esta penalización es acumulativa.
+Una Infección causa -1 a la Salud máxima por día que pase sin **Tratamiento Adecuado**. Si sufre multiples Infecciones esta penalización es acumulativa.
 
-* Si tu Salud máxima llega a la mitad de su valor convencional, sufres los síntomas de fiebres y náuseas, que te penalizan con -1 INT.
-* Si tu Salud máxima llega a 1/4 de su valor convencional, sufres gangrena en la parte del cuerpo afectada, que te penaliza con -1 VIG.
-* Si tu Salud máxima llega a 1, sufres sepsis, que te penaliza con -1 a TODAS las tiradas.
-* Si tu Salud máxima llega a 0, has muerto por la infección.
+* Si tu Salud máxima llega a la mitad de su valor convencional, sufres los síntomas de **fiebres y náuseas**, que te penalizan con -1 INT.
+* Si tu Salud máxima llega a 1/4 de su valor convencional, sufres **gangrena** en la parte del cuerpo afectada, que te penaliza con -1 VIG.
+* Si tu Salud máxima llega a 1, sufres **sepsis**, que te penaliza con -1 a TODAS las tiradas.
+* Si tu Salud máxima llega a 0, has **muerto** por la infección.
 
 .. _desangrado:
 
@@ -111,9 +111,9 @@ Desangrado
 
 Algunas heridas pueden causar desangrado. Hay tres tipos:
 
-* Desangrado leve: El personaje pierde 1 punto de Salud por Round.
-* Desangrado grave: El personaje pierde 2 puntos de Salud por Round.
-* Desangrado masivo: El personaje pierde 3 puntos de Salud por Round.
+* **Desangrado leve**: El personaje pierde 1 punto de Salud por Round.
+* **Desangrado grave**: El personaje pierde 2 puntos de Salud por Round.
+* **Desangrado masivo**: El personaje pierde 3 puntos de Salud por Round.
 
 Si se está fuera de Iniciativa, considera cada Round como ~1 minuto.
 
@@ -122,19 +122,25 @@ Si el personaje se está desangrando por múltiples heridas, la pérdida de Salu
 Descanso y Recuperación
 -----------------------
 
+**Descanso**: Cada personaje recupera 1 Punto de Salud y Compostura por hora (a menos que esté hambriento/sediento).
+
+**Buen Descanso**: (en un lugar cómodo y seguro) -> recupera 2 Puntos de Salud y Compostura por hora (a menos que esté hambriento/sediento). 
+
+Tratamiento Adecuado de Heridas
+*******************************
+
 TODO
 
 Hambre y Sed
 ************
 
-TODO
+al final de cada día, cada personaje pierde puntos de Salud y Compostura iguales a la cantidad de días que han pasado sin comer/beber. 
 
 Muerte Incierta
 ---------------
 
-TODO
+Cuando los puntos de Salud de un personaje caen a cero o menos, este cae inconsciente, y podría estar muerto.
 
-Instinto e Inspiración
-----------------------
+El jugador que lo controla debe tirar un d20 dentro de un vaso o recipiente oscuro, sin ver el resultado, y dejarlo oculto (dado vuelta sobre la mesa). Cuando otro personaje vaya a chequear los signos vitales del caído, recién ahí se puede revelar el resultado del dado.
 
-TODO
+Si el **resultado + VIG - [puntos de Salud negativos del personaje]** es igual o mayor a 10, el personaje está vivo, y su Salud sube a 1 punto. Recuperará el conocimiento en breve. Si es menor a 10, el personaje está muerto.
