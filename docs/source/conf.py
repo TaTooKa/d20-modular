@@ -43,6 +43,7 @@ html_static_path = ['_static']
 html_logo = "_static/images/d20-Modular-logo.png" 
 html_theme_options = {
     'logo_only': True,
+    'display_version': True,
     "use_sidenotes": True,
 }
 

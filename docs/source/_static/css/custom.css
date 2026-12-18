@@ -80,9 +80,3 @@ html[data-theme="dark"] img:not(.only-dark, .dark-light) {
 .tooltipster-base .tooltipster-content .pst-scrollable-table-container {
   overflow-x: inherit;
 }
-
-/* Hide the Read the Docs version flyout in the lower-right corner. */
-.rst-versions,
-.readthedocs-flyout {
-  display: none !important;
-}
