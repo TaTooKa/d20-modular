@@ -20,7 +20,17 @@ Con el resultado de la tirada de Iniciativa, por cada 5 puntos por encima del re
 Armadura / Protección
 ---------------------
 
-TODO
+La Armadura representa el nivel de protección física que lleva un personaje. Cada punto de **Armadura** reduce en 1 el daño recibido por ataques físicos antes de aplicarlo a la **Salud** o determinar la gravedad de una **Herida**.
+
+.. csv-table::
+   :header: "Nombre", "Armadura", "Descripción"
+   :widths: 25, 10, 65
+
+   "**Ropa gruesa / Cuero**", "1", "Chaqueta de moto, campera de cuero o ropa de trabajo pesada. Ocultable y cotidiana. Sin penalizaciones."
+   "**Chaleco antibalas ligero**", "2", "Chaleco blando (Kevlar) para usar bajo la ropa o prendas anticorte. Frena calibres chicos y cortes leves; no frena rifles. Sin penalizaciones."
+   "**Chaleco táctico policial**", "3", "Chaleco medio con cobertura extendida, típico de fuerzas de seguridad y equipo antidisturbios. Visible y llamativo. **-1 DES** (o Desventaja en sigilo)."
+   "**Blindaje pesado con placas**", "4", "Chaleco con placas rígidas (cerámica o acero), equipo militar/SWAT o traje antiexplosivos. Frena munición de rifle. Muy voluminoso: **-2 DES** y dificultades para correr o nadar."
+   "**Escudo**", "+1", "Escudo antidisturbios o balístico ligero. Ocupa una mano."
 
 Combate con Armas a Distancia
 -----------------------------
