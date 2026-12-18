@@ -32,8 +32,68 @@ La Armadura representa el nivel de protección física que lleva un personaje. C
    "**Blindaje pesado con placas**", "4", "Chaleco con placas rígidas (cerámica o acero), equipo militar/SWAT o traje antiexplosivos. Frena munición de rifle. Muy voluminoso: **-2 DES** y dificultades para correr o nadar."
    "**Escudo**", "+1", "Escudo antidisturbios o balístico ligero. Ocupa una mano."
 
+Combate Meleé / Cuerpo a Cuerpo
+-------------------------------
+
+Los ataques Cuerpo a Cuerpo se resuelven tirando d20 + VIG contra una Dificultad base de 12, modificada por el :ref:`Alcance <combate-alcance>` de las armas de los combatientes.
+
+.. _combate-alcance:
+
+Alcance
+*******
+
+Las armas meleé y ataques CaC pueden ser de *corto*, *medio* o *largo alcance*.
+
+* Puñetazos, cuchillos, dagas: **corto alcance** (menos de 1 metro).
+* Patadas, espadas, hachas, bates de béisbol, lanzas cortas: **medio alcance** (1 a 2 metros).
+* Lanzas largas, alabardas, zwëihander: **largo alcance** (2 metros).
+
+Por cada nivel de diferencia en alcance, el contrincante beneficiado gana +2. 
+
+   Por ejemplo, si dos luchadores pelean con los puños, están igualados y no hay bonificadores de alcance. Pero si uno de ellos tiene un palo de medio alcance, entonces ese tiene un +2. Si un contrincante tiene un cuchillo y su enemigo tiene una lanza larga, entonces la diferencia de alcance es de 2 niveles, es decir el del cuchillo tiene un -4, o el de la lanza larga tiene un +4, depende quién tire y defienda en esa acción (el modificador de alcance se aplica solo una vez en cada acción, ya sea de ataque o defensa).
+
+Armas Cuerpo a Cuerpo
+*********************
+
+.. csv-table:: 
+   :widths: 25, 25, 25, 25
+   :header: "Tipo de Arma", "Daño", "Alcance", "Especial"
+
+   "Puñetazos",  "d3 contundente", "corto alcance", "Sin armas"
+   "Patadas",  "d3 contundente", "medio alcance", "Sin armas"
+   "Cuchillo", "d4 cortante/perforante", "corto alcance", "Una mano, ocultable"
+   "Daga", "d4 cortante/perforante", "corto alcance", "Una mano, ocultable"
+   "Garrote", "d4 contundente", "corto alcance", "Una mano, ocultable"
+   "Hacha de mano", "d6 cortante", "corto alcance", "Una mano, arrojable"
+   "Espada corta", "d6 cortante/perforante", "medio alcance", "Una mano"
+   "Martillo", "d6 contundente", "medio alcance", "Una mano"
+   "Estoque", "d6 perforante", "medio alcance", "Una mano"
+   "Espada larga", "d8 cortante/perforante", "medio alcance", "Una o Dos manos"
+   "Lanza corta / Javalina", "d6 perforante", "medio alcance", "Arrojable"
+   "Hacha", "d6 cortante", "medio alcance", "Una o Dos manos"
+   "Mazo de guerra", "d8 contundente", "medio alcance", "Dos manos"
+   "Gran Hacha", "d8 cortante", "medio alcance", "Dos manos"
+   "Lanza larga", "d8 perforante", "largo alcance", "Dos manos"
+   "Alabarda", "d10 cortante", "largo alcance", "Dos manos"
+   "Zwëihander", "d10 cortante/perforante", "largo alcance", "Dos manos"
+
+A Dos manos, o Dos Armas
+************************
+
+* Las armas que son a *Una o Dos manos* pueden usarse con una sola mano, pero si se usan *a Dos manos*, hacen +1 Daño.
+* Usar dos armas de *Una mano* en cada mano te penaliza en -2 a tus tiradas de ataque, pero puedes usar el :ref:`alcance <combate-alcance>` más largo de las dos, y si impactas, combinas el Daño de ambas. 
+
+Presas y Agarres
+****************
+
+TODO
+
 Combate con Armas a Distancia
 -----------------------------
+
+Los ataques A Distancia se resuelven con una tirada de d20 + DES contra una Dificultad base de 10, modificada por la :ref:`Distancia <combate-distancia>`, :ref:`Silueta <combate-silueta>` y :ref:`Cobertura <combate-cobertura>` del objetivo.
+
+.. _combate-distancia:
 
 Distancia
 *********
@@ -55,6 +115,8 @@ Por cada categoría de distancia de diferencia entre el objetivo y el Alcance ó
    "**Larga**", "31 – 100 m", "—"
    "**Extrema**", "100+ m", "Sin mira óptica, el tirador tiene **Desventaja**."
 
+.. _combate-silueta:
+
 Silueta
 *******
 
@@ -75,6 +137,8 @@ Por cada incremento de tamaño (persona > automóvil > camión > casa, etc), la 
    "Autobús / Camión", "-3"
    "Casa / Cabaña", "-4"
 
+.. _combate-cobertura:
+
 Cobertura
 *********
 
@@ -87,26 +151,8 @@ Si alguien está a cubierto, la dificultad para acertarle se incrementa:
    "Completa (solo la cabeza u hombros visibles)", "+4"
    "Total (cuerpo completo detrás de cobertura)", "Imposible"
 
-Armas
-*****
-
-Cuerpo a cuerpo (Meleé)
-~~~~~~~~~~~~~~~~~~~~~~~
-
-.. csv-table::
-   :header: "Arma", "Daño", "Tipo", "Notas"
-   :widths: 28, 10, 22, 40
-
-   "**Sin armas (puños, patadas)**", "d3", "Contundente", "—"
-   "**Cuchillo / Navaja**", "d4", "Perforante / Cortante", "Ocultable."
-   "**Tonfa / Garrote / Palo**", "d4", "Contundente", "La tonfa puede usarse para bloquear (+1 a defensa pasiva)."
-   "**Machete / Hacha de mano**", "d6", "Cortante", "—"
-   "**Bate de béisbol / Fierro**", "d6", "Contundente", "A dos manos."
-   "**Hacha grande / Maza**", "d8", "Cortante / Contundente", "A dos manos."
-
-
-A Distancia 
-~~~~~~~~~~~
+Armas a Distancia
+*****************
 
 .. csv-table::
    :header: "Arma", "Daño", "Tipo", "Alcance óptimo", "Munición", "Notas / Modos"
@@ -125,7 +171,7 @@ A Distancia
    "**Lanzamisiles / RPG**", "3d8", "Quemadura / Perforante", "Larga", "Monotiro (1 cohete)", "Ignora **4 de Armadura**. Daño de **Área** (*Mediana*). Un solo tiro por carga."
 
 Disparos en Ráfaga/Automático
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 La mayoría de armas de fuego disparan de a un proyectil a la vez ("Single-Shot", o "SS"). Hay armas automáticas que pueden ser disparadas en Ráfaga ("Burst-Fire", o "BF") o en modo Automático ("Full-Auto", o "FA"). Cuando un personaje dispare en su turno, su jugador simplemente debe declarar en qué modo de fuego lo hará, gastando el mínimo de balas requeridas y ganando los beneficios correspondientes.
 
@@ -137,21 +183,21 @@ La mayoría de armas de fuego disparan de a un proyectil a la vez ("Single-Shot"
    "Automático (FA)", "6", "+2 a la tirada de ataque + tira el daño dos veces."
 
 Apuntar
-^^^^^^^
+~~~~~~~
 
 * Si un personaje gasta su movimiento durante ese turno para apuntar, gana +1 a la tirada de disparo.
 * Si un personaje pasa todo su turno apuntando, gana +2 a la tirada de disparo en el próximo Round (acumulativo con el anterior).
 
 Fuego de cobertura
-^^^^^^^^^^^^^^^^^^
+~~~~~~~~~~~~~~~~~~
 
 Un personaje puede gastar su acción para disparar hacia la posición o cobertura de un enemigo (o una zona específica), obligándolo a mantener la cabeza gacha. Puede gastar cualquier cantidad de balas de su cargador actual.
 
-* **Dificultad del chequeo:** La base es **12** [#]_, y se le suma un bonificador según el modo de fuego empleado:
+   **Dificultad del chequeo:** La base es **12** [#]_, y se le suma un bonificador según el modo de fuego empleado:
 
-  * **Normal (SS):** +0 (Dificultad 12)
-  * **Ráfaga (BF):** +2 (Dificultad 14)
-  * **Automático (FA):** +4 (Dificultad 16)
+   * **Normal (SS):** +0 (Dificultad 12)
+   * **Ráfaga (BF):** +2 (Dificultad 14)
+   * **Automático (FA):** +4 (Dificultad 16)
 
 .. [#] *(A criterio del DJ, si el tirador utiliza una ametralladora pesada o rotativa, puede sumar un +2 adicional a la Dificultad.)*
 
@@ -161,7 +207,7 @@ Mientras dure el fuego de cobertura (hasta el próximo turno del tirador), cualq
 * **Si falla:** Queda **suprimido** y no puede salir de cobertura en su turno. Sin embargo, si el jugador decide forzar la acción de todas formas, puede hacerlo pagando el precio de perder **d2 puntos de Compostura**.
 
 Exponerse al fuego 
-##################
+^^^^^^^^^^^^^^^^^^
 
 Cualquier personaje que salga de cobertura o se asome mientras está bajo fuego de cobertura (haya pasado la tirada de **VOL** o haya pagado la Compostura) debe realizar una tirada de **DES** contra la misma Dificultad. Si falla, **recibe el daño** del arma como si hubiera sido impactado normalmente.
 
@@ -217,23 +263,7 @@ Requieren colocación, armado o detonador (temporizador, cable o control remoto)
    "**Bomba sucia** (*radiológica*)", "10d20", "Quemadura / Contundente", "Mediana", "Esparce material radiactivo hasta distancia *Extrema* a favor del viento. Sin traje de protección: **-2 a todo** y **-1 a la Salud Máxima** por día hasta recibir tratamiento."
    "**Bomba nuclear táctica** (*Maletín*)", "Destrucción total", "Quemadura / Radiación", "Mapa entero", "Incendiaria. Arrasa la zona al instante, ciega a cualquiera que mire el destello sin protección y deja una zona letal de lluvia radiactiva."
 
-Combate Meleé / Cuerpo a Cuerpo
--------------------------------
 
-Alcance
-*******
-
-TODO
-
-A Dos manos, o Dos Armas
-************************
-
-TODO
-
-Presas y Agarres
-****************
-
-TODO
 
 Combate con Miniaturas
 ----------------------
