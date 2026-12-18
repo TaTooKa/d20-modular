@@ -38,7 +38,22 @@ Combate con Armas a Distancia
 Distancia
 *********
 
-TODO
+Cada arma a distancia tiene un **Alcance óptimo** (la categoría o rango de distancia en la que fue diseñada para operar). Si el objetivo se encuentra dentro del Alcance óptimo del arma, no hay penalización (**+0** a la Dificultad).
+
+Por cada categoría de distancia de diferencia entre el objetivo y el Alcance óptimo del arma (tanto si está más cerca como más lejos), la Dificultad del disparo se incrementa en **+2**.
+
+   Por ejemplo: un fusil de asalto con alcance óptimo **Mediana** / **Larga** dispara sin penalización en esas dos distancias, sufre **+2** a la Dificultad a *Corta* o *Extrema*, **+4** a *A quemarropa* y **+6** a *Adyacente*.
+
+.. csv-table::
+   :header: "Categoría", "Rango aprox.", "Notas"
+   :widths: 18, 15, 67
+
+   "**Adyacente**", "Contacto / < 1 m", "Distancia de cuerpo a cuerpo. Armas largas (fusiles, escopetas, etc.) sufren **Desventaja** adicional por incomodidad de maniobra."
+   "**A quemarropa**", "1 – 2 m", "Distancia óptima para escopetas y armas cortas."
+   "**Corta**", "3 – 10 m", "Distancia estándar de tiroteo urbano."
+   "**Mediana**", "11 – 30 m", "—"
+   "**Larga**", "31 – 100 m", "—"
+   "**Extrema**", "100+ m", "Sin mira óptica, el tirador tiene **Desventaja**."
 
 Silueta
 *******
@@ -75,10 +90,42 @@ Si alguien está a cubierto, la dificultad para acertarle se incrementa:
 Armas
 *****
 
-TODO
+Cuerpo a cuerpo (Meleé)
+~~~~~~~~~~~~~~~~~~~~~~~
+
+.. csv-table::
+   :header: "Arma", "Daño", "Tipo", "Notas"
+   :widths: 28, 10, 22, 40
+
+   "**Sin armas (puños, patadas)**", "d3", "Contundente", "—"
+   "**Cuchillo / Navaja**", "d4", "Perforante / Cortante", "Ocultable."
+   "**Tonfa / Garrote / Palo**", "d4", "Contundente", "La tonfa puede usarse para bloquear (+1 a defensa pasiva)."
+   "**Machete / Hacha de mano**", "d6", "Cortante", "—"
+   "**Bate de béisbol / Fierro**", "d6", "Contundente", "A dos manos."
+   "**Hacha grande / Maza**", "d8", "Cortante / Contundente", "A dos manos."
+
+
+A Distancia 
+~~~~~~~~~~~
+
+.. csv-table::
+   :header: "Arma", "Daño", "Tipo", "Alcance óptimo", "Munición", "Notas / Modos"
+   :widths: 21, 7, 15, 13, 16, 28
+
+   "**Arco / Ballesta**", "d6", "Perforante", "Mediana", "Carcaj (1 flecha/virote)", "Silenciosa. Recarga lenta (1 acción)."
+   "**Pistola / Revólver (9mm, .38)**", "d6", "Perforante", "Corta", "Cargador (12–15) / Tambor (6)", "Ocultable. Modo **SS**."
+   "**Pistola pesada (.44, .45)**", "d8", "Perforante", "Corta", "Cargador (7–8) / Tambor (6)", "Retroceso fuerte. Modo **SS**."
+   "**Subfusil (MP5, Uzi)**", "d6", "Perforante", "Corta", "Cargador (30)", "Compacto. Modos **SS / BF / FA**."
+   "**Escopeta**", "d8", "Perforante / Contundente", "A quemarropa", "Tubo / Cargador (6–8 cartuchos)", "**+2 al daño** en *Adyacente* o *A quemarropa*. Recarga lenta."
+   "**Fusil de asalto (M4, AK)**", "d10", "Perforante", "Mediana / Larga", "Cargador (30)", "Ignora **1 de Armadura**. Modos **SS / BF / FA**."
+   "**Rifle de francotirador**", "d12", "Perforante", "Larga / Extrema", "Cargador (5–10)", "Ignora **2 de Armadura**. Recarga lenta / Cerrojo."
+   "**Ametralladora pesada**", "d12", "Perforante", "Larga", "Cinta / Caja (100)", "Ignora **2 de Armadura**. Requiere trípode o dos manos. Modos **BF / FA**."
+   "**Ametralladora rotativa** (*Minigun*)", "2d8", "Perforante", "Mediana", "Cinta / Mochila (500+)", "Ignora **2 de Armadura**. Solo modo **FA** (gasta 10 balas por tiro). **-2 DES** al moverse con ella en mano. +2 al daño por cada Round consecutivo disparando."
+   "**Lanzagranadas**", "2d6", "Quemadura / Contundente", "Mediana", "Tubo (1) / Tambor (6 granadas)", "Daño de **Área** (*Cercana*). Recarga lenta."
+   "**Lanzamisiles / RPG**", "3d8", "Quemadura / Perforante", "Larga", "Monotiro (1 cohete)", "Ignora **4 de Armadura**. Daño de **Área** (*Mediana*). Un solo tiro por carga."
 
 Disparos en Ráfaga/Automático
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 La mayoría de armas de fuego disparan de a un proyectil a la vez ("Single-Shot", o "SS"). Hay armas automáticas que pueden ser disparadas en Ráfaga ("Burst-Fire", o "BF") o en modo Automático ("Full-Auto", o "FA"). Cuando un personaje dispare en su turno, su jugador simplemente debe declarar en qué modo de fuego lo hará, gastando el mínimo de balas requeridas y ganando los beneficios correspondientes.
 
@@ -90,20 +137,85 @@ La mayoría de armas de fuego disparan de a un proyectil a la vez ("Single-Shot"
    "Automático (FA)", "6", "+2 a la tirada de ataque + tira el daño dos veces."
 
 Apuntar
-~~~~~~~
+^^^^^^^
 
 * Si un personaje gasta su movimiento durante ese turno para apuntar, gana +1 a la tirada de disparo.
 * Si un personaje pasa todo su turno apuntando, gana +2 a la tirada de disparo en el próximo Round (acumulativo con el anterior).
 
 Fuego de cobertura
-~~~~~~~~~~~~~~~~~~
+^^^^^^^^^^^^^^^^^^
 
-TODO
+Un personaje puede gastar su acción para disparar hacia la posición o cobertura de un enemigo (o una zona específica), obligándolo a mantener la cabeza gacha. Puede gastar cualquier cantidad de balas de su cargador actual.
+
+* **Dificultad del chequeo:** La base es **12** [#]_, y se le suma un bonificador según el modo de fuego empleado:
+
+  * **Normal (SS):** +0 (Dificultad 12)
+  * **Ráfaga (BF):** +2 (Dificultad 14)
+  * **Automático (FA):** +4 (Dificultad 16)
+
+.. [#] *(A criterio del DJ, si el tirador utiliza una ametralladora pesada o rotativa, puede sumar un +2 adicional a la Dificultad.)*
+
+Mientras dure el fuego de cobertura (hasta el próximo turno del tirador), cualquier personaje en la zona afectada que quiera salir de su cobertura o asomarse para actuar debe realizar una tirada de **VOL** contra esa Dificultad:
+
+* **Si tiene éxito:** Logra superar el miedo y puede salir de cobertura (o asomarse).
+* **Si falla:** Queda **suprimido** y no puede salir de cobertura en su turno. Sin embargo, si el jugador decide forzar la acción de todas formas, puede hacerlo pagando el precio de perder **d2 puntos de Compostura**.
+
+Exponerse al fuego 
+##################
+
+Cualquier personaje que salga de cobertura o se asome mientras está bajo fuego de cobertura (haya pasado la tirada de **VOL** o haya pagado la Compostura) debe realizar una tirada de **DES** contra la misma Dificultad. Si falla, **recibe el daño** del arma como si hubiera sido impactado normalmente.
+
+Además, cualquier personaje que actúe dentro del área cubierta por la balacera recibe **Desventaja** a todas sus tiradas.
 
 Explosivos
-~~~~~~~~~~
+**********
 
-TODO
+Los explosivos afectan a **todo lo que se encuentre dentro de su radio de efecto**, sin importar la cobertura parcial. Solo una **Cobertura Total** (detrás de un muro sólido, en una trinchera o en otra habitación) bloquea el daño o lo reduce a la mitad a criterio del DJ.
+
+Si un explosivo tarda un instante en detonar (como una granada arrojada), los objetivos dentro del área pueden intentar una tirada de **DES** (Dificultad 15) para tirarse cuerpo a tierra y **reducir el daño a la mitad**.
+
+Explosivos Arrojadizos
+~~~~~~~~~~~~~~~~~~~~~~
+
+Se lanzan a mano (alcance óptimo típico: *Corta*). El personaje tira **d20 + DES** contra la **Dificultad por Distancia**. Si falla, el explosivo se desvía una distancia *Cercana* en una dirección aleatoria (`1d8`).
+
+.. csv-table::
+   :header: "Explosivo", "Daño", "Tipo", "Radio de efecto", "Notas / Efecto"
+   :widths: 22, 10, 16, 15, 37
+
+   "**Granada de mano (fragmentación)**", "2d6", "Perforante", "A quemarropa", "Metralla clásica."
+   "**Granada de concusión**", "d6", "Contundente", "A quemarropa", "Los afectados deben pasar una tirada de **VIG** (Dif. 12) o sufrir  Desventaja por d4 turnos."
+   "**Granada aturdidora** (*Flashbang*)", "—", "—", "A quemarropa", "Ciega y ensordece por d4 turnos (**Desventaja** en todas las acciones) a quienes estén en el radio."
+   "**Granada de humo**", "—", "—", "A quemarropa", "Crea una nube densa que otorga **Cobertura Total** visual durante d4 turnos (o unos minutos)."
+   "**Lata de gas lacrimógeno**", "—", "—", "A quemarropa", "Quienes fallen una tirada de **VIG** (Dif. 12) sufren **Desventaja** en sus acciones por tos y lagrimeo."
+   "**Granada de fósforo blanco**", "2d6", "Quemadura", "Corta", "Incendiaria. Además crea el efecto de una **Granada de humo**."
+   "**Cóctel Molotov**", "d6", "Quemadura", "A quemarropa", "Incendiario, improvisado. Prende fuego la zona (1 punto de daño extra por turno hasta apagarse)."
+   "**Bomba de caño / de clavos**", "d6", "Perforante", "A quemarropa", "Improvisada. Sufre **-2** a la tirada de lanzamiento por ser inestable."
+
+
+Explosivos de Colocación / Demolición
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Requieren colocación, armado o detonador (temporizador, cable o control remoto). El personaje tira **d20 + INT** contra una Dificultad definida por la situación (10 para una colocación simple, 15 para demolición precisa o trampa camuflada).
+
+.. csv-table::
+   :header: "Explosivo", "Daño", "Tipo", "Radio de efecto", "Notas / Efecto"
+   :widths: 22, 10, 16, 15, 37
+
+   "**Carga de termita**", "2d8", "Quemadura", "Adyacente", "Incendiaria. Ignora toda la **Armadura**; ideal para fundir metal, candados o cerraduras."
+   "**Carga de brecha** (*Breaching*)", "2d6", "Contundente", "Adyacente", "Direccional: hace todo el daño a la puerta o pared donde se coloca; quienes estén detrás sufren solo d4."
+   "**Explosivo plástico C4**", "3d6", "Contundente / Quemadura", "Corta", "Ignora **2 de Armadura**. Fácil de moldear y detonar a distancia."
+   "**Carga de demolición (bolsa)**", "3d8", "Contundente / Quemadura", "Corta", "Ignora **2 de Armadura**. Pensada para estructuras pequeñas y vehículos."
+   "**Mina terrestre** (*Claymore*)", "2d6", "Perforante", "A quemarropa", "Activada por presión, cable o control remoto. La *Claymore* es direccional (cono frontal)."
+   "**Carga de dinamita**", "4d6", "Contundente / Quemadura", "Mediana", "Ignora **2 de Armadura**. Clásica de minería y demolición."
+   "**Carga hueca** (*Shaped Charge*)", "4d8", "Perforante / Quemadura", "Corta", "Direccional. Ignora **3 de Armadura**. Hace el doble de daño a estructuras y vehículos blindados."
+   "**Carga pesada** (*barril ANFO*)", "4d10", "Contundente / Quemadura", "Larga", "Requiere bastante tiempo y preparación. Puede derrumbar un edificio mediano si se coloca en soportes."
+   "**Coche bomba** (*sedán*)", "3d10", "Perforante / Quemadura", "Larga", "Metralla masiva. Hasta distancia *Mediana*, la cobertura cuenta un nivel por debajo por vidrios y restos."
+   "**Camión bomba** (*carga pesada*)", "4d10", "Contundente / Quemadura", "Extrema", "Arrasa una cuadra entera. Cualquiera cerca sin **Cobertura Total** queda aniquilado."
+   "**Bomba aérea** (*JDAM 500 lb*)", "4d12", "Contundente / Quemadura", "Larga", "Requiere designador de blanco o vehículo aéreo para desplegarse."
+   "**Bomba antibúnker** (*Bunker Buster*)", "6d12", "Perforante / Quemadura", "Corta", "Penetra la estructura antes de detonar: ignora toda la **Cobertura** y **Armadura** interna."
+   "**Bomba sucia** (*radiológica*)", "10d20", "Quemadura / Contundente", "Mediana", "Esparce material radiactivo hasta distancia *Extrema* a favor del viento. Sin traje de protección: **-2 a todo** y **-1 a la Salud Máxima** por día hasta recibir tratamiento."
+   "**Bomba nuclear táctica** (*Maletín*)", "Destrucción total", "Quemadura / Radiación", "Mapa entero", "Incendiaria. Arrasa la zona al instante, ciega a cualquiera que mire el destello sin protección y deja una zona letal de lluvia radiactiva."
 
 Combate Meleé / Cuerpo a Cuerpo
 -------------------------------
