@@ -18,3 +18,4 @@ d20 Modular
    :hidden:
 
    pages/worlds/mundo-plantilla
+   pages/worlds/ciencia-ficcion-espacial
