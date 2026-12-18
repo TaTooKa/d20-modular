@@ -26,11 +26,11 @@ La Armadura representa el nivel de protección física que lleva un personaje. C
    :header: "Nombre", "Armadura", "Descripción"
    :widths: 25, 10, 65
 
-   "**Ropa gruesa / Cuero**", "1", "Chaqueta de moto, campera de cuero o ropa de trabajo pesada. Ocultable y cotidiana. Sin penalizaciones."
-   "**Chaleco antibalas ligero**", "2", "Chaleco blando (Kevlar) para usar bajo la ropa o prendas anticorte. Frena calibres chicos y cortes leves; no frena rifles. Sin penalizaciones."
-   "**Chaleco táctico policial**", "3", "Chaleco medio con cobertura extendida, típico de fuerzas de seguridad y equipo antidisturbios. Visible y llamativo. **-1 DES** (o Desventaja en sigilo)."
-   "**Blindaje pesado con placas**", "4", "Chaleco con placas rígidas (cerámica o acero), equipo militar/SWAT o traje antiexplosivos. Frena munición de rifle. Muy voluminoso: **-2 DES** y dificultades para correr o nadar."
-   "**Escudo**", "+1", "Escudo antidisturbios o balístico ligero. Ocupa una mano."
+   "**Ropa gruesa / Cuero**", "1", "Chaqueta de moto, campera de cuero o ropa de trabajo pesada. **Ocultable** y cotidiana. Sin penalizaciones."
+   "**Chaleco antibalas ligero**", "2", "Chaleco blando (Kevlar) para usar bajo la ropa o prendas anticorte. **Evidente**. Sin penalizaciones."
+   "**Chaleco táctico policial**", "3", "Chaleco medio con cobertura extendida, típico de fuerzas de seguridad y equipo antidisturbios. Visible y **llamativo**. **-1 DES** (o Desventaja en sigilo)."
+   "**Blindaje pesado con placas**", "4", "Chaleco con placas rígidas (cerámica o acero), equipo militar/SWAT o traje antiexplosivos. Muy **voluminoso**: **-2 DES** y dificultades para correr o nadar."
+   "**Escudo**", "+1", "Escudo antidisturbios o balístico ligero. **Ocupa una mano**."
 
 Combate Meleé / Cuerpo a Cuerpo
 -------------------------------
@@ -86,7 +86,35 @@ A Dos manos, o Dos Armas
 Presas y Agarres
 ****************
 
-TODO
+Iniciar una presa o agarre
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+El atacante gasta su acción y realiza una tirada de **VIG** (o **DES** si utiliza una técnica o llave) contra una Dificultad de **10 + VIG o DES del objetivo** (lo que sea más alto en el defensor).
+
+* El modificador de :ref:`Alcance <combate-alcance>` también aplica: intentar agarrar a alguien que empuña un arma de *medio* o *largo alcance* impone el penalizador normal de alcance (**-2** o **-4**) al que intenta agarrar.
+
+Efectos de estar apresado
+~~~~~~~~~~~~~~~~~~~~~~~~~
+
+* El personaje agarrado **no puede moverse** por su cuenta.
+* Sufre **Desventaja** en todas sus tiradas físicas que no sean para intentar soltarse o atacar con un arma de *corto alcance* (puños, cuchillo, daga, pistola a quemarropa).
+* El atacante ocupa al menos una mano (o ambas si desea inmovilizar por completo al objetivo).
+
+Opciones en turnos siguientes
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Mientras mantenga la presa, en su turno el atacante puede elegir realizar una de las siguientes acciones:
+
+* **Apretar / Golpear:** Causa **d3** de daño contundente automático (o **d4** si el atacante tiene una ventaja clara, como un estrangulamiento).
+* **Arrastrar:** Mueve al objetivo apresado junto consigo hasta una distancia **Cercana** (a criterio del DJ, puede requerir una tirada de **VIG** si el objetivo es mucho más pesado o se resiste activamente).
+* **Derribar:** Tira al objetivo al suelo (queda en Desventaja para defenderse o levantarse).
+* **Desarmar:** Le quita un arma que tenga en mano (mediante una tirada opuesta de **DES**).
+* **Inmovilizar / Escudo humano:** Si lo sostiene con ambas manos, puede interponerlo ante ataques a distancia (**Cobertura Parcial** o **Completa** contra disparos).
+
+Escapar de la presa
+~~~~~~~~~~~~~~~~~~~
+
+En su turno, el defensor puede gastar su acción para intentar zafarse con una tirada de **VIG** o **DES** contra una Dificultad de **10 + VIG del atacante** (si el atacante lo sujeta con ambas manos, la Dificultad aumenta en **+2**). Si tiene éxito, se libera y queda a distancia *Adyacente*.
 
 Combate con Armas a Distancia
 -----------------------------
@@ -185,7 +213,9 @@ La mayoría de armas de fuego disparan de a un proyectil a la vez ("Single-Shot"
 Apuntar
 ~~~~~~~
 
-* Si un personaje gasta su movimiento durante ese turno para apuntar, gana +1 a la tirada de disparo.
+Un personaje puede optar por apuntar con cuidado para tirar +PER en vez de hacerlo con +DES y su memoria muscular.
+
+* Si un personaje gasta su movimiento gratuito durante ese turno para apuntar, gana +1 a la tirada de disparo.
 * Si un personaje pasa todo su turno apuntando, gana +2 a la tirada de disparo en el próximo Round (acumulativo con el anterior).
 
 Fuego de cobertura
@@ -264,23 +294,39 @@ Requieren colocación, armado o detonador (temporizador, cable o control remoto)
    "**Bomba nuclear táctica** (*Maletín*)", "Destrucción total", "Quemadura / Radiación", "Mapa entero", "Incendiaria. Arrasa la zona al instante, ciega a cualquiera que mire el destello sin protección y deja una zona letal de lluvia radiactiva."
 
 
-
 Combate con Miniaturas
 ----------------------
 
-TODO
+Reglas adicionales para adaptar el combate a una grilla cuadriculada o hexagonal con miniaturas estándar de 28mm.
 
 Unidades de medida, Escalas y Grillas
 *************************************
 
-TODO
+Para jugar con miniaturas sobre una grilla (cuadrada o hexagonal), cada **casillero** equivale a **1,5 metros** (o 5 pies en el sistema imperial).
+
+La equivalencia con las categorías de distancia de combate es la siguiente:
+
+.. csv-table::
+   :header: "Categoría", "Metros", "Casilleros (1,5 m)"
+   :widths: 30, 35, 35
+
+   "**Adyacente**", "< 1 m (contacto)", "Casillero contiguo (1)"
+   "**A quemarropa / Cercana**", "1 – 2 m", "1 a 2 casilleros"
+   "**Corta / Mediana**", "3 – 10 m", "2 a 6 casilleros"
+   "**Larga**", "31 – 100 m", "20+ casilleros"
+   "**Extrema**", "100+ m", "66+ casilleros"
 
 Movimiento
 ~~~~~~~~~~
 
-TODO
+En su turno, un personaje puede:
+
+* **Moverse gratis** hasta una distancia **Cercana** (**2 casilleros** / 3 m) y realizar su acción.
+* **Gastar su acción para moverse** (correr/esprintar), lo que le permite desplazarse hasta **3 + DES** casilleros adicionales (mínimo 1).
 
 Mecánicas Especiales
 ********************
 
-(Flanqueo, Barrida, Empuje)
+* **Flanqueo:** Si dos o más aliados se encuentran en casilleros opuestos (o rodeando) a un mismo enemigo en distancia *Adyacente*, ambos obtienen **Ventaja** en sus tiradas de ataque cuerpo a cuerpo contra él.
+* **Barrida (Derribo):** El atacante gasta su acción para intentar tirar al suelo a un enemigo *Adyacente* con una tirada de **VIG** contra **10 + VIG o DES del objetivo** (lo que sea más alto). Si tiene éxito, el enemigo cae derribado (sufre **Desventaja** en sus ataques y defensa cuerpo a cuerpo, y debe gastar su movimiento para levantarse).
+* **Empuje:** El atacante gasta su acción para empujar a un objetivo *Adyacente* con una tirada opuesta de **VIG**. Si tiene éxito, lo desplaza una cantidad de casilleros  en dirección contraria iguales a su VIG (mínimo 1). Los multiplicadores por Crítico afectan esta distancia. Si lo empuja contra un obstáculo, le hace 1 de Daño contundente por cada casillero recorrido.
