@@ -9,7 +9,7 @@ Algunas situaciones pueden causar "daño" de Compostura a aquellos que la sufran
 * Un aliado derrotado: d3
 * Líder del grupo derrotado: d6
 * Mitad o más del grupo derrotado: d6
-* Presenciar algo terribe u horroroso: d4 a d8
+* Presenciar algo terrible u horroroso: d4 a d8
 
 El DJ puede declarar que este daño de Compostura es automático, o que solo lo sufren aquellos personajes que fallen una tirada de VOL con Dificultad 10.
 
@@ -34,4 +34,4 @@ Inspiración
 
 Un personaje puede arengar a sus aliados, con un grito de guerra bien hecho, un discurso inspiracional, etc.
 
-Si logra pasar una tirada de CAR contra una Dificultad de 15, los aliados cercanos que lo puedan escuchar recibien esa inspiración. Pueden obtener Ventaja en Chequeos de Pérdida de Compostura o de Pánico, y si están en un estado de Pánico, pueden recuperarse más rápido.
+Si logra pasar una tirada de CAR contra una Dificultad de 15, los aliados cercanos que lo puedan escuchar reciben esa inspiración. Pueden obtener Ventaja en Chequeos de Pérdida de Compostura o de Pánico, y si están en un estado de Pánico, pueden recuperarse más rápido.
