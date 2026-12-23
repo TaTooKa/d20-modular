@@ -6,13 +6,13 @@ Creación de Personaje
 
 Los personajes comienzan con los siguientes valores de Atributos: **-2, -1, +0, +1, +2, +3** (Distribuidos a gusto por el jugador).
 
-Especies 
-********
+Fisiología 
+**********
 
 Humanos
 ~~~~~~~
 
-La especie más numerosa y adaptable del espacio conocido. Presentes en casi todas las facciones (*Federación Terrana*, *UPP*, *Aegis*, *USS*, *Concordato de Lyra*, *Dominio de Arcturus* y *Hegemonía de Fomalhaut*), los humanos carecen de rasgos físicos extremos, pero destacan por su versatilidad cultural y resiliencia.
+La especie más numerosa y adaptable del espacio conocido. Presentes en casi todas las facciones y sectores del espacio cercano, los humanos carecen de rasgos físicos extremos, pero destacan por su versatilidad cultural y resiliencia.
 
 * **Atributo versátil:** Obtienes **+1 a un Atributo** a tu elección en la creación del personaje.
 * **Trasfondo de facción:** Tienes **Ventaja** en tiradas sociales, burocráticas o de supervivencia relacionadas con la facción o el entorno en el que te criaste (ej. gravedad cero, estaciones aduaneras, fronteras mineras o núcleos corporativos).
@@ -28,39 +28,11 @@ Seres artificiales con conciencia propia, ya sea con apariencia mecánico-indust
 * **Chasis (elige uno):**
 
   * *Piel sintética:* Puedes pasar por humano en inspecciones superficiales. No tienes Armadura natural.
-  * *Chasis reforzado:* Obtienes **Armadura natural 2** (no acumulable con ropa ligera, pero sí con blindajes tácticos o escudos), pero eres claramente artificial y sufres **-1 CAR** en interacciones con humanos desconfiados.
+  * *Chasis reforzado:* Obtienes **Armadura natural 1** (no acumulable con ropa ligera, pero sí con blindajes tácticos o escudos), pero eres claramente artificial y sufres **-1 CAR** en interacciones con humanos desconfiados.
 * **Mantenimiento, no descanso:** No recuperas **Salud** descansando ni con medicina convencional; requieres reparaciones usando herramientas y tiradas de **INT** (como con la clase *Mecánico*).
-* **Vulnerabilidad:** Sufres **+2 de daño adicional** (o **Desventaja** en tiradas de salvación) ante ataques eléctricos, descargas de pulso electromagnético (**EMP**) o guerra electrónica dirigida.
-
-
-Mintari
-~~~~~~~
-
-Originarios del *Protectorado Mintari*, son humanoides longevos, de facciones estilizadas y temperamento disciplinado y contemplativo. Su cultura valora el equilibrio mental y la introspección, lo que los convierte en los principales practicantes de los poderes *Mentálicos*.
-
-* **Disciplina mental:** Obtienes **+1 VOL** o **+1 PER** (a elección) y **+1 a tu Compostura Máxima**.
-* **Afinidad mentálica:** Si tomas niveles en la clase *Mentálico*, tienes **Ventaja** en tiradas para detectar *Jump Points* dormidos o anomalías gravitacionales.
-* **Constitución frágil:** Sufres **-1 VIG** (lo cual también afecta ligeramente tu Salud base).
-
-
-Antareanos
-~~~~~~~~~~
-
-Miembros del *Imperio Antareano*. Son artrópodos bípedos de gran tamaño, recubiertos por un caparazón quitinoso natural. Físicamente imponentes y adaptados a la gravedad alta y al combate cuerpo a cuerpo, suelen resultar intimidantes o difíciles de acomodar en estaciones diseñadas para humanos.
-
-* **Caparazón quitinoso:** Obtienes **Armadura natural 2** de base (protege contra cortes y golpes leves).
-* **Fuerza artrópoda:** Obtienes **+1 VIG** y haces **+1 de daño** en ataques cuerpo a cuerpo con tus extremidades o armas pesadas.
-* **Voluminoso y ajeno:** Sufres **-1 CAR** en interacciones sociales con especies humanoides. Además, requieres armaduras, trajes EVA y literas adaptadas a tu tamaño (el equipo humano estándar no te cabe).
-
-
-Vael’keth *(Opcional)*
-~~~~~~~~~~~~~~~~~~~~~~
-
-Enigmáticos y reservados habitantes del *Pacto de Pollux*. Son humanoides altos, sin boca visible y con cuatro ojos oscuros que perciben rangos amplios del espectro electromagnético y gravitacional. Rara vez se mezclan con otras especies fuera de acuerdos científicos o de navegación.
-
-* **Sentidos anómalos:** Obtienes **+1 PER**. Puedes ver en la oscuridad casi total y percibir fluctuaciones electromagnéticas, radiación o *Jump Points* cercanos de forma instintiva.
-* **Comunicación no verbal:** Tienes **Desventaja** en tiradas de **CAR** frente a especies que no conozcan tu lenguaje gestual o sistemas de traducción, y puedes generar inquietud (**-1 Compostura** en interlocutores nerviosos, a criterio del DJ).
-* **Fragilidad física:** Sufres **-1 VIG** y tienes **Desventaja** en tiradas de resistencia contra venenos, toxinas o cambios bruscos de atmósfera.
+* **Vulnerabilidad eléctrica:** Sufres **+2 de daño adicional** ante ataques eléctricos, descargas de pulso electromagnético (**EMP**) o guerra electrónica dirigida.
+* **Falta de Empatía:** Tu mente artificial no es capaz de lograr completamente la intuición, experiencia ni empatía humana. Sufres Desventaja a cualquier tirada de **CAR** o social, pero ganas Ventaja a cualquier tirada de **VOL** para resistir miedos, estrés, etcétera.
+* **Memoria Jóven:** Las inteligencias artificiales tienen conocimientos y memorias implantados, pero no tienen experiencias propias (actúan como adultos pero en realidad tienen mentes de niños). Sufres Desventaja en cualquier chequeo de INT o VOL que dependa de las experiencias vividas de un humano normal. Además, si tu mente "envejece" más de 5 años, sufrirás "fragmentación" (una especie de *Alzheimer* de las IAs) a menos que te sometas regularmente a terapias de defragmentación o borrados de memoria.
 
 Clases
 ******
@@ -163,8 +135,8 @@ Diplomático, espía, contrabandista o negociador (*face*). El Agente sobrevive 
    "**5**", "+1 CAR", "**Maestro del Engaño:** Una vez por sesión, puedes invocar una identidad falsa, permiso corporativo o salvoconducto perfectamente falsificado que resiste inspecciones rutinarias."
 
 
-Mentálico
-~~~~~~~~~
+Psíquico
+~~~~~~~~
 
 Canalizador de poderes psíquicos (*Mentallics*). Comunes en el *Protectorado Mintari* y extremadamente raros (y codiciados o temidos) en las demás facciones. Sus dones se apoyan en el esfuerzo mental y el desgaste de su propia *Compostura*.
 
