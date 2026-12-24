@@ -32,10 +32,32 @@ La Armadura representa el nivel de protección física que lleva un personaje. C
    "**Blindaje pesado con placas**", "4", "Chaleco con placas rígidas (cerámica o acero), equipo militar/SWAT o traje antiexplosivos. Muy **voluminoso**: **-2 DES** y dificultades para correr o nadar."
    "**Escudo**", "+1", "Escudo antidisturbios o balístico ligero. **Ocupa una mano**."
 
+.. _combate-silueta:
+
+Silueta
+-------
+
+La "Silueta" es una simplificación de la sección visible y el tamaño del objetivo al cual atacar en Meleé o a Distancia. Cuanto más grande su silueta, más fácil será acertarle.
+
+Por cada incremento de tamaño (persona > automóvil > camión > casa, etc), la dificultad se reduce en -1. Por cada decremento de tamaño (persona > niño > mascota > objeto maleable, etc) la dificultad se incrementa en +1.
+
+.. csv-table::
+   :widths: 70, 30
+   :header: "Silueta", "Modificador a la Dificultad"
+
+   "Rata / Objeto de mano", "+3"
+   "Mascota / Mochila", "+2"
+   "Niño / persona agachada", "+1"
+   "**Persona adulta**", "**+0**"
+   "Caballo / Motocicleta", "-1"
+   "Automóvil / Carruaje", "-2"
+   "Autobús / Camión", "-3"
+   "Casa / Cabaña", "-4"
+
 Combate Meleé / Cuerpo a Cuerpo
 -------------------------------
 
-Los ataques Cuerpo a Cuerpo se resuelven tirando d20 + VIG contra una Dificultad base de 12, modificada por el :ref:`Alcance <combate-alcance>` de las armas de los combatientes.
+Los ataques Cuerpo a Cuerpo se resuelven tirando **d20 + VIG contra una Dificultad base de 10 + [DES del defensor]**, modificada por la :ref:`Silueta <combate-silueta>` del defensor, y el :ref:`Alcance <combate-alcance>` de las armas de los combatientes.
 
 .. _combate-alcance:
 
@@ -142,28 +164,6 @@ Por cada categoría de distancia de diferencia entre el objetivo y el Alcance ó
    "**Mediana**", "11 – 30 m", "—"
    "**Larga**", "31 – 100 m", "—"
    "**Extrema**", "100+ m", "Sin mira óptica, el tirador tiene **Desventaja**."
-
-.. _combate-silueta:
-
-Silueta
-*******
-
-La "Silueta" es una simplificación de la sección visible y el tamaño del objetivo al cual disparar. Cuanto más grande su silueta, más fácil será acertarle.
-
-Por cada incremento de tamaño (persona > automóvil > camión > casa, etc), la dificultad se reduce en -1. Por cada decremento de tamaño (persona > niño > mascota > objeto maleable, etc) la dificultad se incrementa en +1.
-
-.. csv-table::
-   :widths: 70, 30
-   :header: "Silueta", "Modificador a la Dificultad"
-
-   "Rata / Objeto de mano", "+3"
-   "Mascota / Mochila", "+2"
-   "Niño / persona agachada", "+1"
-   "**Persona adulta**", "**+0**"
-   "Caballo / Motocicleta", "-1"
-   "Automóvil / Carruaje", "-2"
-   "Autobús / Camión", "-3"
-   "Casa / Cabaña", "-4"
 
 .. _combate-cobertura:
 
