@@ -57,7 +57,9 @@ Por cada incremento de tamaño (persona > automóvil > camión > casa, etc), la 
 Combate Meleé / Cuerpo a Cuerpo
 -------------------------------
 
-Los ataques Cuerpo a Cuerpo se resuelven tirando **d20 + VIG contra una Dificultad base de 10 + [DES del defensor]**, modificada por la :ref:`Silueta <combate-silueta>` del defensor, y el :ref:`Alcance <combate-alcance>` de las armas de los combatientes.
+Los ataques Cuerpo a Cuerpo se resuelven tirando **d20 + VIG contra una Dificultad base de 10 + [DES del defensor]** [#]_, modificada por la :ref:`Silueta <combate-silueta>` del objetivo, y el :ref:`Alcance <combate-alcance>` de las armas de los combatientes.
+
+.. [#] Si el objetivo no puede esquivar o no puede percibir el ataque (distraído, ciego, inconsciente, etc), entonces no se suma el bonificador de +DES.
 
 .. _combate-alcance:
 
@@ -83,14 +85,14 @@ Armas Cuerpo a Cuerpo
 
    "Puñetazos",  "d3 contundente", "corto alcance", "Sin armas"
    "Patadas",  "d3 contundente", "medio alcance", "Sin armas"
-   "Cuchillo", "d4 cortante/perforante", "corto alcance", "Una mano, ocultable"
-   "Daga", "d4 cortante/perforante", "corto alcance", "Una mano, ocultable"
+   "Navaja", "d3 cortante/perforante", "corto alcance", "Una mano, ocultable"
+   "Daga / Cuchillo", "d4 cortante/perforante", "corto alcance", "Una mano, ocultable"
    "Garrote", "d4 contundente", "corto alcance", "Una mano, ocultable"
    "Hacha de mano", "d6 cortante", "corto alcance", "Una mano, arrojable"
    "Espada corta", "d6 cortante/perforante", "medio alcance", "Una mano"
    "Martillo", "d6 contundente", "medio alcance", "Una mano"
    "Estoque", "d6 perforante", "medio alcance", "Una mano"
-   "Espada larga", "d8 cortante/perforante", "medio alcance", "Una o Dos manos"
+   "Espada larga", "d6 cortante/perforante", "medio alcance", "Una o Dos manos"
    "Lanza corta / Javalina", "d6 perforante", "medio alcance", "Arrojable"
    "Hacha", "d6 cortante", "medio alcance", "Una o Dos manos"
    "Mazo de guerra", "d8 contundente", "medio alcance", "Dos manos"
@@ -102,8 +104,15 @@ Armas Cuerpo a Cuerpo
 A Dos manos, o Dos Armas
 ************************
 
-* Las armas que son a *Una o Dos manos* pueden usarse con una sola mano, pero si se usan *a Dos manos*, hacen +1 Daño.
-* Usar dos armas de *Una mano* en cada mano te penaliza en -2 a tus tiradas de ataque, pero puedes usar el :ref:`alcance <combate-alcance>` más largo de las dos, y si impactas, combinas el Daño de ambas. 
+* Las armas que son a *"Una o Dos manos"* pueden usarse con una sola mano, pero si se usan *a Dos manos*, hacen +1 Daño.
+* Usar dos armas de *Una mano* en cada mano te penaliza en -1 a -3 a tus tiradas de ataque, pero puedes usar el :ref:`alcance <combate-alcance>` más largo de las dos, y si impactas, tira el daño de ambas y te quedas con el más alto. 
+
+.. csv-table:: Combate a dos armas 
+   :header: "Alcance de ambas armas", "Penalizador al ataque"
+
+   "*corto alcance* + *corto alcance*", "-1"
+   "*corto alcance* + *medio alcance*", "-2"
+   "*medio alcance* + *medio alcance*", "-3"
 
 Presas y Agarres
 ****************
