@@ -12,6 +12,7 @@ d20 Modular
    pages/rules/resistencia-recuperacion
    pages/rules/compostura-panico
    pages/rules/super-poderes
+   pages/rules/magia
 
 .. toctree::
    :caption: Mundos
