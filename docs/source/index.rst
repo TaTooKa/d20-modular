@@ -13,6 +13,7 @@ d20 Modular
    pages/rules/compostura-panico
    pages/rules/super-poderes
    pages/rules/magia
+   pages/rules/recursos-comida
 
 .. toctree::
    :caption: Ambientaciones
