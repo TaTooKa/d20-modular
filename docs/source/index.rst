@@ -15,8 +15,7 @@ d20 Modular
    pages/rules/magia
 
 .. toctree::
-   :caption: Mundos
+   :caption: Ambientaciones
    :hidden:
 
-   pages/worlds/mundo-plantilla
    pages/worlds/ciencia-ficcion-espacial
